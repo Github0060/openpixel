@@ -2,7 +2,7 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-<a href="https://ma1902056219-coder.github.io/openpixel/"><img src="docs/assets/openpixel-banner.gif" alt="OpenPixel：46个可以运行、探索和修改的像素小世界" width="100%"></a>
+<a href="https://ma1902056219-coder.github.io/openpixel/"><img src="https://ma1902056219-coder.github.io/openpixel/docs/assets/openpixel-banner.gif" alt="OpenPixel：46个可以运行、探索和修改的像素小世界" width="100%"></a>
 
 # OpenPixel · 像素万象
 
@@ -10,19 +10,19 @@
 
 46 个浏览器实时绘制的像素实验：从一滴水的涟漪，到两座星系的相撞。
 
-<img src="docs/assets/badge-works.svg" alt="46件作品"> <img src="docs/assets/badge-runtime.svg" alt="浏览器运行"> <a href="LICENSE"><img src="docs/assets/badge-license.svg" alt="MIT许可"></a>
+<img src="https://ma1902056219-coder.github.io/openpixel/docs/assets/badge-works.svg" alt="46件作品"> <img src="https://ma1902056219-coder.github.io/openpixel/docs/assets/badge-runtime.svg" alt="浏览器运行"> <a href="LICENSE"><img src="https://ma1902056219-coder.github.io/openpixel/docs/assets/badge-license.svg" alt="MIT许可"></a>
 
-[下载当前源码](https://github.com/ma1902056219-coder/openpixel/archive/refs/heads/main.zip) · [作品目录](#作品目录) · [开始运行](#开始运行) · [修改指南](docs/guide.md)
+[下载当前源码](https://github.com/Github0060/openpixel/archive/refs/heads/main.zip) · [作品目录](#作品目录) · [开始运行](#开始运行) · [修改指南](docs/guide.md)
 
 
-**[▶ 在线体验全部作品](https://ma1902056219-coder.github.io/openpixel/)**
+**[▶ 在线体验全部作品](https://web.delete.run/)**
 
 </div>
 
 ## 先看它们动起来
 
 <div align="center">
-<img src="docs/assets/showcase.gif" alt="实际运行画面：点水产生涟漪、鱼群避让、星系相撞" width="850">
+<img src="https://ma1902056219-coder.github.io/openpixel/docs/assets/showcase.gif" alt="实际运行画面：点水产生涟漪、鱼群避让、星系相撞" width="850">
 </div>
 
 来自真实运行的作品画面。点击作品图卡即可在线体验，也能下载源码改成自己的版本。
@@ -40,13 +40,13 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/puddle-worlds/"><img src="works/puddle-worlds/poster.webp" alt="水洼倒影" width="100%"><br><strong>水洼倒影</strong></a><br><sub>镜头跳进水洼，翻到另一条街</sub><br><a href="works/puddle-worlds/source.js">查看源码</a> · <a href="works/puddle-worlds/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/walking-colossus/"><img src="works/walking-colossus/poster.webp" alt="巨像" width="100%"><br><strong>巨像</strong></a><br><sub>一头石兽，背着整座古城从夕阳前走过</sub><br><a href="works/walking-colossus/source.js">查看源码</a> · <a href="works/walking-colossus/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/uv-graffiti/"><img src="works/uv-graffiti/poster.webp" alt="喷漆" width="100%"><br><strong>喷漆</strong></a><br><sub>在砖墙画一笔，换成紫外灯就会亮</sub><br><a href="works/uv-graffiti/source.js">查看源码</a> · <a href="works/uv-graffiti/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/puddle-worlds/"><img src="https://ma1902056219-coder.github.io/openpixel/works/puddle-worlds/poster.webp" alt="水洼倒影" width="100%"><br><strong>水洼倒影</strong></a><br><sub>镜头跳进水洼，翻到另一条街</sub><br><a href="works/puddle-worlds/source.js">查看源码</a> · <a href="works/puddle-worlds/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/walking-colossus/"><img src="https://ma1902056219-coder.github.io/openpixel/works/walking-colossus/poster.webp" alt="巨像" width="100%"><br><strong>巨像</strong></a><br><sub>一头石兽，背着整座古城从夕阳前走过</sub><br><a href="works/walking-colossus/source.js">查看源码</a> · <a href="works/walking-colossus/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/uv-graffiti/"><img src="https://ma1902056219-coder.github.io/openpixel/works/uv-graffiti/poster.webp" alt="喷漆" width="100%"><br><strong>喷漆</strong></a><br><sub>在砖墙画一笔，换成紫外灯就会亮</sub><br><a href="works/uv-graffiti/source.js">查看源码</a> · <a href="works/uv-graffiti/README.md">操作说明</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/bell-at-dawn/"><img src="works/bell-at-dawn/poster.webp" alt="撞钟" width="100%"><br><strong>撞钟</strong></a><br><sub>撞一下铜钟，云散开，雪落下来</sub><br><a href="works/bell-at-dawn/source.js">查看源码</a> · <a href="works/bell-at-dawn/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/flipdot-night/"><img src="works/flipdot-night/poster.webp" alt="翻片屏的一夜" width="100%"><br><strong>翻片屏的一夜</strong></a><br><sub>车站关门后，站牌上的字掉下来变成沙丘</sub><br><a href="works/flipdot-night/source.js">查看源码</a> · <a href="works/flipdot-night/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/bell-at-dawn/"><img src="https://ma1902056219-coder.github.io/openpixel/works/bell-at-dawn/poster.webp" alt="撞钟" width="100%"><br><strong>撞钟</strong></a><br><sub>撞一下铜钟，云散开，雪落下来</sub><br><a href="works/bell-at-dawn/source.js">查看源码</a> · <a href="works/bell-at-dawn/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/flipdot-night/"><img src="https://ma1902056219-coder.github.io/openpixel/works/flipdot-night/poster.webp" alt="翻片屏的一夜" width="100%"><br><strong>翻片屏的一夜</strong></a><br><sub>车站关门后，站牌上的字掉下来变成沙丘</sub><br><a href="works/flipdot-night/source.js">查看源码</a> · <a href="works/flipdot-night/README.md">操作说明</a></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -57,13 +57,13 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/drone-light-show/"><img src="works/drone-light-show/poster.webp" alt="千机夜空" width="100%"><br><strong>千机夜空</strong></a><br><sub>让 1200 个光点从地球变成鲸鱼</sub><br><a href="works/drone-light-show/source.js">查看源码</a> · <a href="works/drone-light-show/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/storm-lightning/"><img src="works/storm-lightning/poster.webp" alt="雷暴" width="100%"><br><strong>雷暴</strong></a><br><sub>画一条线，松手劈出闪电</sub><br><a href="works/storm-lightning/source.js">查看源码</a> · <a href="works/storm-lightning/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/soap-film/"><img src="works/soap-film/poster.webp" alt="肥皂泡" width="100%"><br><strong>肥皂泡</strong></a><br><sub>吹出一个泡泡，看彩膜流动到破裂</sub><br><a href="works/soap-film/source.js">查看源码</a> · <a href="works/soap-film/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/drone-light-show/"><img src="https://ma1902056219-coder.github.io/openpixel/works/drone-light-show/poster.webp" alt="千机夜空" width="100%"><br><strong>千机夜空</strong></a><br><sub>让 1200 个光点从地球变成鲸鱼</sub><br><a href="works/drone-light-show/source.js">查看源码</a> · <a href="works/drone-light-show/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/storm-lightning/"><img src="https://ma1902056219-coder.github.io/openpixel/works/storm-lightning/poster.webp" alt="雷暴" width="100%"><br><strong>雷暴</strong></a><br><sub>画一条线，松手劈出闪电</sub><br><a href="works/storm-lightning/source.js">查看源码</a> · <a href="works/storm-lightning/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/soap-film/"><img src="https://ma1902056219-coder.github.io/openpixel/works/soap-film/poster.webp" alt="肥皂泡" width="100%"><br><strong>肥皂泡</strong></a><br><sub>吹出一个泡泡，看彩膜流动到破裂</sub><br><a href="works/soap-film/source.js">查看源码</a> · <a href="works/soap-film/README.md">操作说明</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/dewdrop-refraction/"><img src="works/dewdrop-refraction/poster.webp" alt="一滴露水" width="100%"><br><strong>一滴露水</strong></a><br><sub>水滴里有一朵倒过来的花</sub><br><a href="works/dewdrop-refraction/source.js">查看源码</a> · <a href="works/dewdrop-refraction/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/rice-field-perspective/"><img src="works/rice-field-perspective/poster.webp" alt="稻田画" width="100%"><br><strong>稻田画</strong></a><br><sub>从田埂上看是色块，登塔才看见一只鹤</sub><br><a href="works/rice-field-perspective/source.js">查看源码</a> · <a href="works/rice-field-perspective/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/dewdrop-refraction/"><img src="https://ma1902056219-coder.github.io/openpixel/works/dewdrop-refraction/poster.webp" alt="一滴露水" width="100%"><br><strong>一滴露水</strong></a><br><sub>水滴里有一朵倒过来的花</sub><br><a href="works/dewdrop-refraction/source.js">查看源码</a> · <a href="works/dewdrop-refraction/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/rice-field-perspective/"><img src="https://ma1902056219-coder.github.io/openpixel/works/rice-field-perspective/poster.webp" alt="稻田画" width="100%"><br><strong>稻田画</strong></a><br><sub>从田埂上看是色块，登塔才看见一只鹤</sub><br><a href="works/rice-field-perspective/source.js">查看源码</a> · <a href="works/rice-field-perspective/README.md">操作说明</a></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -74,13 +74,13 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/palette-waterfall/"><img src="works/palette-waterfall/poster.webp" alt="色彩循环瀑布" width="100%"><br><strong>色彩循环瀑布</strong></a><br><sub>像素编号不动，瀑布却在流</sub><br><a href="works/palette-waterfall/source.js">查看源码</a> · <a href="works/palette-waterfall/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/living-knit/"><img src="works/living-knit/poster.webp" alt="会动的毛衣" width="100%"><br><strong>会动的毛衣</strong></a><br><sub>一针针织出来，图案里的鹿跑了起来</sub><br><a href="works/living-knit/source.js">查看源码</a> · <a href="works/living-knit/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/pinhole-eclipse/"><img src="works/pinhole-eclipse/poster.webp" alt="树影日食" width="100%"><br><strong>树影日食</strong></a><br><sub>拖动月亮，树荫里的光斑都变成月牙</sub><br><a href="works/pinhole-eclipse/source.js">查看源码</a> · <a href="works/pinhole-eclipse/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/palette-waterfall/"><img src="https://ma1902056219-coder.github.io/openpixel/works/palette-waterfall/poster.webp" alt="色彩循环瀑布" width="100%"><br><strong>色彩循环瀑布</strong></a><br><sub>像素编号不动，瀑布却在流</sub><br><a href="works/palette-waterfall/source.js">查看源码</a> · <a href="works/palette-waterfall/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/living-knit/"><img src="https://ma1902056219-coder.github.io/openpixel/works/living-knit/poster.webp" alt="会动的毛衣" width="100%"><br><strong>会动的毛衣</strong></a><br><sub>一针针织出来，图案里的鹿跑了起来</sub><br><a href="works/living-knit/source.js">查看源码</a> · <a href="works/living-knit/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/pinhole-eclipse/"><img src="https://ma1902056219-coder.github.io/openpixel/works/pinhole-eclipse/poster.webp" alt="树影日食" width="100%"><br><strong>树影日食</strong></a><br><sub>拖动月亮，树荫里的光斑都变成月牙</sub><br><a href="works/pinhole-eclipse/source.js">查看源码</a> · <a href="works/pinhole-eclipse/README.md">操作说明</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/rain-instrument/"><img src="works/rain-instrument/poster.webp" alt="雨的乐器" width="100%"><br><strong>雨的乐器</strong></a><br><sub>把瓶瓶罐罐挪到屋檐下，让雨来演奏</sub><br><a href="works/rain-instrument/source.js">查看源码</a> · <a href="works/rain-instrument/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/ink-slash/"><img src="works/ink-slash/poster.webp" alt="水墨斩" width="100%"><br><strong>水墨斩</strong></a><br><sub>用一笔飞白，把竹林划开</sub><br><a href="works/ink-slash/source.js">查看源码</a> · <a href="works/ink-slash/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/rain-instrument/"><img src="https://ma1902056219-coder.github.io/openpixel/works/rain-instrument/poster.webp" alt="雨的乐器" width="100%"><br><strong>雨的乐器</strong></a><br><sub>把瓶瓶罐罐挪到屋檐下，让雨来演奏</sub><br><a href="works/rain-instrument/source.js">查看源码</a> · <a href="works/rain-instrument/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/ink-slash/"><img src="https://ma1902056219-coder.github.io/openpixel/works/ink-slash/poster.webp" alt="水墨斩" width="100%"><br><strong>水墨斩</strong></a><br><sub>用一笔飞白，把竹林划开</sub><br><a href="works/ink-slash/source.js">查看源码</a> · <a href="works/ink-slash/README.md">操作说明</a></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -91,27 +91,27 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/iron-flower/"><img src="works/iron-flower/poster.webp" alt="打铁花" width="100%"><br><strong>打铁花</strong></a><br><sub>雪夜里，一棒打出满天铁花</sub><br><a href="works/iron-flower/source.js">查看源码</a> · <a href="works/iron-flower/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/watercolor/"><img src="works/watercolor/poster.webp" alt="水彩晕染" width="100%"><br><strong>水彩晕染</strong></a><br><sub>让颜色在湿纸上自己生长</sub><br><a href="works/watercolor/source.js">查看源码</a> · <a href="works/watercolor/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/coral-reef/"><img src="works/coral-reef/poster.webp" alt="珊瑚礁" width="100%"><br><strong>珊瑚礁</strong></a><br><sub>碰一下，整片珊瑚依次收起</sub><br><a href="works/coral-reef/source.js">查看源码</a> · <a href="works/coral-reef/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/iron-flower/"><img src="https://ma1902056219-coder.github.io/openpixel/works/iron-flower/poster.webp" alt="打铁花" width="100%"><br><strong>打铁花</strong></a><br><sub>雪夜里，一棒打出满天铁花</sub><br><a href="works/iron-flower/source.js">查看源码</a> · <a href="works/iron-flower/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/watercolor/"><img src="https://ma1902056219-coder.github.io/openpixel/works/watercolor/poster.webp" alt="水彩晕染" width="100%"><br><strong>水彩晕染</strong></a><br><sub>让颜色在湿纸上自己生长</sub><br><a href="works/watercolor/source.js">查看源码</a> · <a href="works/watercolor/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/coral-reef/"><img src="https://ma1902056219-coder.github.io/openpixel/works/coral-reef/poster.webp" alt="珊瑚礁" width="100%"><br><strong>珊瑚礁</strong></a><br><sub>碰一下，整片珊瑚依次收起</sub><br><a href="works/coral-reef/source.js">查看源码</a> · <a href="works/coral-reef/README.md">操作说明</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/dandelion/"><img src="works/dandelion/poster.webp" alt="蒲公英" width="100%"><br><strong>蒲公英</strong></a><br><sub>吹散一朵，再长出一片</sub><br><a href="works/dandelion/source.js">查看源码</a> · <a href="works/dandelion/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/kaleidoscope/"><img src="works/kaleidoscope/poster.webp" alt="万花筒" width="100%"><br><strong>万花筒</strong></a><br><sub>转一下，就得到一朵新图案</sub><br><a href="works/kaleidoscope/source.js">查看源码</a> · <a href="works/kaleidoscope/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/dandelion/"><img src="https://ma1902056219-coder.github.io/openpixel/works/dandelion/poster.webp" alt="蒲公英" width="100%"><br><strong>蒲公英</strong></a><br><sub>吹散一朵，再长出一片</sub><br><a href="works/dandelion/source.js">查看源码</a> · <a href="works/dandelion/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/kaleidoscope/"><img src="https://ma1902056219-coder.github.io/openpixel/works/kaleidoscope/poster.webp" alt="万花筒" width="100%"><br><strong>万花筒</strong></a><br><sub>转一下，就得到一朵新图案</sub><br><a href="works/kaleidoscope/source.js">查看源码</a> · <a href="works/kaleidoscope/README.md">操作说明</a></td>
 <td width="33%"></td>
 </tr>
 </table>
 
 ## 开始运行
 
-1. [下载并解压合集](https://github.com/ma1902056219-coder/openpixel/archive/refs/heads/main.zip)，或克隆此仓库。
+1. [下载并解压合集](https://github.com/Github0060/openpixel/archive/refs/heads/main.zip)，或克隆此仓库。
 2. 双击根目录 `index.html` 进入合集，也可以直接打开任一 `works/<作品目录>/index.html`。
 3. 先看演示，再点击画面接管操作；每件作品的按键和玩法写在对应页面里。
 
 如果浏览器限制本地文件，或希望用本地服务器运行：
 
 ```bash
-git clone https://github.com/ma1902056219-coder/openpixel.git
+git clone https://github.com/Github0060/openpixel.git
 cd openpixel
 python -m http.server 8080 --bind 127.0.0.1
 ```
@@ -128,22 +128,22 @@ python -m http.server 8080 --bind 127.0.0.1
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/night-pond/"><img src="works/night-pond/poster.webp" alt="夜池的实际运行画面" width="100%"><br><strong>夜池</strong></a><br><sub>点水扭曲倒影，投食让锦鲤靠近</sub><br><a href="works/night-pond/source.js">查看源码</a> · <a href="works/night-pond/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/plasma-globe/"><img src="works/plasma-globe/poster.webp" alt="等离子球的实际运行画面" width="100%"><br><strong>等离子球</strong></a><br><sub>手指聚拢电弧，切换电光颜色</sub><br><a href="works/plasma-globe/source.js">查看源码</a> · <a href="works/plasma-globe/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/chladni-plate/"><img src="works/chladni-plate/poster.webp" alt="克拉尼板的实际运行画面" width="100%"><br><strong>克拉尼板</strong></a><br><sub>振动频率改变粒子形成的结线图案</sub><br><a href="works/chladni-plate/source.js">查看源码</a> · <a href="works/chladni-plate/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/night-pond/"><img src="https://ma1902056219-coder.github.io/openpixel/works/night-pond/poster.webp" alt="夜池的实际运行画面" width="100%"><br><strong>夜池</strong></a><br><sub>点水扭曲倒影，投食让锦鲤靠近</sub><br><a href="works/night-pond/source.js">查看源码</a> · <a href="works/night-pond/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/plasma-globe/"><img src="https://ma1902056219-coder.github.io/openpixel/works/plasma-globe/poster.webp" alt="等离子球的实际运行画面" width="100%"><br><strong>等离子球</strong></a><br><sub>手指聚拢电弧，切换电光颜色</sub><br><a href="works/plasma-globe/source.js">查看源码</a> · <a href="works/plasma-globe/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/chladni-plate/"><img src="https://ma1902056219-coder.github.io/openpixel/works/chladni-plate/poster.webp" alt="克拉尼板的实际运行画面" width="100%"><br><strong>克拉尼板</strong></a><br><sub>振动频率改变粒子形成的结线图案</sub><br><a href="works/chladni-plate/source.js">查看源码</a> · <a href="works/chladni-plate/README.md">操作说明</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/ferrofluid/"><img src="works/ferrofluid/poster.webp" alt="磁流体的实际运行画面" width="100%"><br><strong>磁流体</strong></a><br><sub>移动磁场，控制黑色液体的尖峰与反光</sub><br><a href="works/ferrofluid/source.js">查看源码</a> · <a href="works/ferrofluid/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/cracking-ice/"><img src="works/cracking-ice/poster.webp" alt="冰裂的实际运行画面" width="100%"><br><strong>冰裂</strong></a><br><sub>按压裂冰，观察应力线与碎裂传播</sub><br><a href="works/cracking-ice/source.js">查看源码</a> · <a href="works/cracking-ice/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/frost-window/"><img src="works/frost-window/poster.webp" alt="霜窗的实际运行画面" width="100%"><br><strong>霜窗</strong></a><br><sub>擦除霜花，观察玻璃水珠与霜的再生</sub><br><a href="works/frost-window/source.js">查看源码</a> · <a href="works/frost-window/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/ferrofluid/"><img src="https://ma1902056219-coder.github.io/openpixel/works/ferrofluid/poster.webp" alt="磁流体的实际运行画面" width="100%"><br><strong>磁流体</strong></a><br><sub>移动磁场，控制黑色液体的尖峰与反光</sub><br><a href="works/ferrofluid/source.js">查看源码</a> · <a href="works/ferrofluid/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/cracking-ice/"><img src="https://ma1902056219-coder.github.io/openpixel/works/cracking-ice/poster.webp" alt="冰裂的实际运行画面" width="100%"><br><strong>冰裂</strong></a><br><sub>按压裂冰，观察应力线与碎裂传播</sub><br><a href="works/cracking-ice/source.js">查看源码</a> · <a href="works/cracking-ice/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/frost-window/"><img src="https://ma1902056219-coder.github.io/openpixel/works/frost-window/poster.webp" alt="霜窗的实际运行画面" width="100%"><br><strong>霜窗</strong></a><br><sub>擦除霜花，观察玻璃水珠与霜的再生</sub><br><a href="works/frost-window/source.js">查看源码</a> · <a href="works/frost-window/README.md">操作说明</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/zen-garden/"><img src="works/zen-garden/poster.webp" alt="枯山水的实际运行画面" width="100%"><br><strong>枯山水</strong></a><br><sub>拖动耙砂，保留高度场与光影的变化</sub><br><a href="works/zen-garden/source.js">查看源码</a> · <a href="works/zen-garden/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/pottery/"><img src="works/pottery/poster.webp" alt="拉坯的实际运行画面" width="100%"><br><strong>拉坯</strong></a><br><sub>拉坯塑形，观察轮廓、旋转与材质</sub><br><a href="works/pottery/source.js">查看源码</a> · <a href="works/pottery/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/kintsugi/"><img src="works/kintsugi/poster.webp" alt="金缮的实际运行画面" width="100%"><br><strong>金缮</strong></a><br><sub>碎片拼合、修补与金色接缝</sub><br><a href="works/kintsugi/source.js">查看源码</a> · <a href="works/kintsugi/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/zen-garden/"><img src="https://ma1902056219-coder.github.io/openpixel/works/zen-garden/poster.webp" alt="枯山水的实际运行画面" width="100%"><br><strong>枯山水</strong></a><br><sub>拖动耙砂，保留高度场与光影的变化</sub><br><a href="works/zen-garden/source.js">查看源码</a> · <a href="works/zen-garden/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/pottery/"><img src="https://ma1902056219-coder.github.io/openpixel/works/pottery/poster.webp" alt="拉坯的实际运行画面" width="100%"><br><strong>拉坯</strong></a><br><sub>拉坯塑形，观察轮廓、旋转与材质</sub><br><a href="works/pottery/source.js">查看源码</a> · <a href="works/pottery/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/kintsugi/"><img src="https://ma1902056219-coder.github.io/openpixel/works/kintsugi/poster.webp" alt="金缮的实际运行画面" width="100%"><br><strong>金缮</strong></a><br><sub>碎片拼合、修补与金色接缝</sub><br><a href="works/kintsugi/source.js">查看源码</a> · <a href="works/kintsugi/README.md">操作说明</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/light-painting/"><img src="works/light-painting/poster.webp" alt="光绘的实际运行画面" width="100%"><br><strong>光绘</strong></a><br><sub>光轨累积、空间旋涡与加色光晕</sub><br><a href="works/light-painting/source.js">查看源码</a> · <a href="works/light-painting/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/light-painting/"><img src="https://ma1902056219-coder.github.io/openpixel/works/light-painting/poster.webp" alt="光绘的实际运行画面" width="100%"><br><strong>光绘</strong></a><br><sub>光轨累积、空间旋涡与加色光晕</sub><br><a href="works/light-painting/source.js">查看源码</a> · <a href="works/light-painting/README.md">操作说明</a></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -153,17 +153,17 @@ python -m http.server 8080 --bind 127.0.0.1
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/sardine-storm/"><img src="works/sardine-storm/poster.webp" alt="沙丁鱼风暴的实际运行画面" width="100%"><br><strong>沙丁鱼风暴</strong></a><br><sub>鱼群受海豚扰动聚合，观察整体运动</sub><br><a href="works/sardine-storm/source.js">查看源码</a> · <a href="works/sardine-storm/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/jellyfish/"><img src="works/jellyfish/poster.webp" alt="水母的实际运行画面" width="100%"><br><strong>水母</strong></a><br><sub>半透明水母、柔软触须与触碰后的发光</sub><br><a href="works/jellyfish/source.js">查看源码</a> · <a href="works/jellyfish/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/saturn-rings/"><img src="works/saturn-rings/poster.webp" alt="土星环的实际运行画面" width="100%"><br><strong>土星环</strong></a><br><sub>投放卫星，观察近轨道碎裂与成环</sub><br><a href="works/saturn-rings/source.js">查看源码</a> · <a href="works/saturn-rings/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/sardine-storm/"><img src="https://ma1902056219-coder.github.io/openpixel/works/sardine-storm/poster.webp" alt="沙丁鱼风暴的实际运行画面" width="100%"><br><strong>沙丁鱼风暴</strong></a><br><sub>鱼群受海豚扰动聚合，观察整体运动</sub><br><a href="works/sardine-storm/source.js">查看源码</a> · <a href="works/sardine-storm/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/jellyfish/"><img src="https://ma1902056219-coder.github.io/openpixel/works/jellyfish/poster.webp" alt="水母的实际运行画面" width="100%"><br><strong>水母</strong></a><br><sub>半透明水母、柔软触须与触碰后的发光</sub><br><a href="works/jellyfish/source.js">查看源码</a> · <a href="works/jellyfish/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/saturn-rings/"><img src="https://ma1902056219-coder.github.io/openpixel/works/saturn-rings/poster.webp" alt="土星环的实际运行画面" width="100%"><br><strong>土星环</strong></a><br><sub>投放卫星，观察近轨道碎裂与成环</sub><br><a href="works/saturn-rings/source.js">查看源码</a> · <a href="works/saturn-rings/README.md">操作说明</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/galaxy-collision/"><img src="works/galaxy-collision/poster.webp" alt="星系相撞的实际运行画面" width="100%"><br><strong>星系相撞</strong></a><br><sub>双星系接近，恒星轨迹拉成长尾</sub><br><a href="works/galaxy-collision/source.js">查看源码</a> · <a href="works/galaxy-collision/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/black-hole/"><img src="works/black-hole/poster.webp" alt="黑洞的实际运行画面" width="100%"><br><strong>黑洞</strong></a><br><sub>吸积盘与透镜视觉，参数化生成宇宙场景</sub><br><a href="works/black-hole/source.js">查看源码</a> · <a href="works/black-hole/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/solar-limb/"><img src="works/solar-limb/poster.webp" alt="太阳边缘的实际运行画面" width="100%"><br><strong>太阳边缘</strong></a><br><sub>日珥、太阳颗粒和地球比例尺</sub><br><a href="works/solar-limb/source.js">查看源码</a> · <a href="works/solar-limb/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/galaxy-collision/"><img src="https://ma1902056219-coder.github.io/openpixel/works/galaxy-collision/poster.webp" alt="星系相撞的实际运行画面" width="100%"><br><strong>星系相撞</strong></a><br><sub>双星系接近，恒星轨迹拉成长尾</sub><br><a href="works/galaxy-collision/source.js">查看源码</a> · <a href="works/galaxy-collision/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/black-hole/"><img src="https://ma1902056219-coder.github.io/openpixel/works/black-hole/poster.webp" alt="黑洞的实际运行画面" width="100%"><br><strong>黑洞</strong></a><br><sub>吸积盘与透镜视觉，参数化生成宇宙场景</sub><br><a href="works/black-hole/source.js">查看源码</a> · <a href="works/black-hole/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/solar-limb/"><img src="https://ma1902056219-coder.github.io/openpixel/works/solar-limb/poster.webp" alt="太阳边缘的实际运行画面" width="100%"><br><strong>太阳边缘</strong></a><br><sub>日珥、太阳颗粒和地球比例尺</sub><br><a href="works/solar-limb/source.js">查看源码</a> · <a href="works/solar-limb/README.md">操作说明</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/aurora/"><img src="works/aurora/poster.webp" alt="极光的实际运行画面" width="100%"><br><strong>极光</strong></a><br><sub>极光带、雪山、木屋与水面倒影</sub><br><a href="works/aurora/source.js">查看源码</a> · <a href="works/aurora/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/aurora/"><img src="https://ma1902056219-coder.github.io/openpixel/works/aurora/poster.webp" alt="极光的实际运行画面" width="100%"><br><strong>极光</strong></a><br><sub>极光带、雪山、木屋与水面倒影</sub><br><a href="works/aurora/source.js">查看源码</a> · <a href="works/aurora/README.md">操作说明</a></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -173,12 +173,12 @@ python -m http.server 8080 --bind 127.0.0.1
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/endless-window/"><img src="works/endless-window/poster.webp" alt="无尽之窗的实际运行画面" width="100%"><br><strong>无尽之窗</strong></a><br><sub>六层嵌套首尾相连，连续推进回到起点</sub><br><a href="works/endless-window/source.js">查看源码</a> · <a href="works/endless-window/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/penrose-tower/"><img src="works/penrose-tower/poster.webp" alt="永登之塔的实际运行画面" width="100%"><br><strong>永登之塔</strong></a><br><sub>转动视角，揭示看似无限上升的楼梯</sub><br><a href="works/penrose-tower/source.js">查看源码</a> · <a href="works/penrose-tower/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/living-jigsaw/"><img src="works/living-jigsaw/poster.webp" alt="活拼图的实际运行画面" width="100%"><br><strong>活拼图</strong></a><br><sub>从多块拼装到画面活过来，路通后车辆前进</sub><br><a href="works/living-jigsaw/source.js">查看源码</a> · <a href="works/living-jigsaw/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/endless-window/"><img src="https://ma1902056219-coder.github.io/openpixel/works/endless-window/poster.webp" alt="无尽之窗的实际运行画面" width="100%"><br><strong>无尽之窗</strong></a><br><sub>六层嵌套首尾相连，连续推进回到起点</sub><br><a href="works/endless-window/source.js">查看源码</a> · <a href="works/endless-window/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/penrose-tower/"><img src="https://ma1902056219-coder.github.io/openpixel/works/penrose-tower/poster.webp" alt="永登之塔的实际运行画面" width="100%"><br><strong>永登之塔</strong></a><br><sub>转动视角，揭示看似无限上升的楼梯</sub><br><a href="works/penrose-tower/source.js">查看源码</a> · <a href="works/penrose-tower/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/living-jigsaw/"><img src="https://ma1902056219-coder.github.io/openpixel/works/living-jigsaw/poster.webp" alt="活拼图的实际运行画面" width="100%"><br><strong>活拼图</strong></a><br><sub>从多块拼装到画面活过来，路通后车辆前进</sub><br><a href="works/living-jigsaw/source.js">查看源码</a> · <a href="works/living-jigsaw/README.md">操作说明</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/ocean-in-a-tank/"><img src="works/ocean-in-a-tank/poster.webp" alt="鱼缸里的海的实际运行画面" width="100%"><br><strong>鱼缸里的海</strong></a><br><sub>普通鱼缸逐渐展现深海尺度</sub><br><a href="works/ocean-in-a-tank/source.js">查看源码</a> · <a href="works/ocean-in-a-tank/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/ocean-in-a-tank/"><img src="https://ma1902056219-coder.github.io/openpixel/works/ocean-in-a-tank/poster.webp" alt="鱼缸里的海的实际运行画面" width="100%"><br><strong>鱼缸里的海</strong></a><br><sub>普通鱼缸逐渐展现深海尺度</sub><br><a href="works/ocean-in-a-tank/source.js">查看源码</a> · <a href="works/ocean-in-a-tank/README.md">操作说明</a></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -188,8 +188,8 @@ python -m http.server 8080 --bind 127.0.0.1
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/crown-knight/"><img src="works/crown-knight/poster.webp" alt="断冠骑士的实际运行画面" width="100%"><br><strong>断冠骑士</strong></a><br><sub>多机位首领战，翻滚、硬直、处决与布料</sub><br><a href="works/crown-knight/source.js">查看源码</a> · <a href="works/crown-knight/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/sunset-loop/"><img src="works/sunset-loop/poster.webp" alt="落日环线的实际运行画面" width="100%"><br><strong>落日环线</strong></a><br><sub>追尾视角、道路透视与落日光照</sub><br><a href="works/sunset-loop/source.js">查看源码</a> · <a href="works/sunset-loop/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/crown-knight/"><img src="https://ma1902056219-coder.github.io/openpixel/works/crown-knight/poster.webp" alt="断冠骑士的实际运行画面" width="100%"><br><strong>断冠骑士</strong></a><br><sub>多机位首领战，翻滚、硬直、处决与布料</sub><br><a href="works/crown-knight/source.js">查看源码</a> · <a href="works/crown-knight/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/sunset-loop/"><img src="https://ma1902056219-coder.github.io/openpixel/works/sunset-loop/poster.webp" alt="落日环线的实际运行画面" width="100%"><br><strong>落日环线</strong></a><br><sub>追尾视角、道路透视与落日光照</sub><br><a href="works/sunset-loop/source.js">查看源码</a> · <a href="works/sunset-loop/README.md">操作说明</a></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -198,9 +198,9 @@ python -m http.server 8080 --bind 127.0.0.1
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/thousand-li/"><img src="works/thousand-li/poster.webp" alt="千里江山的实际运行画面" width="100%"><br><strong>千里江山</strong></a><br><sub>青绿山水长卷、舟桥与云雾的层次</sub><br><a href="works/thousand-li/source.js">查看源码</a> · <a href="works/thousand-li/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/rainbow-bridge/"><img src="works/rainbow-bridge/poster.webp" alt="清明上河图·虹桥的实际运行画面" width="100%"><br><strong>清明上河图·虹桥</strong></a><br><sub>虹桥、行人、船只组成可运行的微型长卷</sub><br><a href="works/rainbow-bridge/source.js">查看源码</a> · <a href="works/rainbow-bridge/README.md">操作说明</a></td>
-<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/rose-window/"><img src="works/rose-window/poster.webp" alt="哥特玫瑰窗的实际运行画面" width="100%"><br><strong>哥特玫瑰窗</strong></a><br><sub>彩色玻璃和地面的投影随光变化</sub><br><a href="works/rose-window/source.js">查看源码</a> · <a href="works/rose-window/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/thousand-li/"><img src="https://ma1902056219-coder.github.io/openpixel/works/thousand-li/poster.webp" alt="千里江山的实际运行画面" width="100%"><br><strong>千里江山</strong></a><br><sub>青绿山水长卷、舟桥与云雾的层次</sub><br><a href="works/thousand-li/source.js">查看源码</a> · <a href="works/thousand-li/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/rainbow-bridge/"><img src="https://ma1902056219-coder.github.io/openpixel/works/rainbow-bridge/poster.webp" alt="清明上河图·虹桥的实际运行画面" width="100%"><br><strong>清明上河图·虹桥</strong></a><br><sub>虹桥、行人、船只组成可运行的微型长卷</sub><br><a href="works/rainbow-bridge/source.js">查看源码</a> · <a href="works/rainbow-bridge/README.md">操作说明</a></td>
+<td width="33%" valign="top"><a href="https://ma1902056219-coder.github.io/openpixel/works/rose-window/"><img src="https://ma1902056219-coder.github.io/openpixel/works/rose-window/poster.webp" alt="哥特玫瑰窗的实际运行画面" width="100%"><br><strong>哥特玫瑰窗</strong></a><br><sub>彩色玻璃和地面的投影随光变化</sub><br><a href="works/rose-window/source.js">查看源码</a> · <a href="works/rose-window/README.md">操作说明</a></td>
 </tr>
 </table>
 
@@ -242,10 +242,10 @@ openpixel/
 
 当前已分五批开放 46 件，后续继续按批次补充。欢迎提交交互改进、性能优化和你的新版本，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-遇到问题时，请在 [Issues](https://github.com/ma1902056219-coder/openpixel/issues) 写清作品名、浏览器和复现步骤。
+遇到问题时，请在 [Issues](https://github.com/Github0060/openpixel/issues) 写清作品名、浏览器和复现步骤。
 
 ## 作者与许可
 
-由 **喵老弟 [@MarkMFFF](https://x.com/MarkMFFF)** 整理与维护。关注账号可以看到作品演示、创作过程和后续批次。
+由 **喵老弟 [@MarkMFFF](https://x.com/yuzusoft)** 整理与维护。关注账号可以看到作品演示、创作过程和后续批次。
 
 代码采用 [MIT License](LICENSE)。你可以学习、修改、分享和用于自己的项目，复用时保留版权和许可文本。风格参考不代表与商业游戏或品牌存在合作关系。原始文件指纹与整理方法见 [SOURCE_NOTES.md](SOURCE_NOTES.md)。
